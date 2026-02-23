@@ -1,0 +1,66 @@
+.game-container {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.pond-wrapper {
+  position: relative;
+  width: 75%;
+  height: 100vh;
+  margin: 0 auto;
+  overflow: hidden;
+}
+
+.pond-background {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  margin: 0 auto;
+}
+
+.ball {
+  position: absolute;
+  cursor: pointer;
+  transition: opacity 0.2s ease;
+  user-select: none;
+}
+
+.ball img {
+  width: 200px;
+  height: 200px;
+  pointer-events: none;
+  box-shadow: none;
+  border: none;
+  background-color: transparent;
+  filter: none !important;
+}
+
+.score {
+  position: absolute;
+  top: 20px;
+  left: 250px;
+  font-size: 24px;
+  color: white;
+  font-weight: bold;
+  z-index: 1000;
+  background-color: rgba(0, 0, 0, 0.5);
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+
+.game-over-message {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: rgba(0, 0, 0, 0.7);
+  color: white;
+  padding: 20px;
+  border-radius: 10px;
+  font-size: 24px;
+  text-align: center;
+  z-index: 1000;
+}

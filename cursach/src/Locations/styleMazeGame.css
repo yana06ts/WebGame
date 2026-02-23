@@ -1,0 +1,70 @@
+
+
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+.maze-container {
+  position: relative;
+  width: 100%;
+  min-height: 100vh; 
+  display: flex;
+  align-items: center; 
+  justify-content: center; 
+  overflow: hidden;
+  background-color: #f0f0f0; 
+}
+
+.maze-image {
+  max-width: 100%; 
+  max-height: 100vh; 
+  height: auto; 
+  width: auto;
+  display: block;
+  margin: 0 auto;
+}
+
+.maze-letter-buttons {
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 280px;
+  z-index: 10;
+}
+
+.maze-letter-buttons button {
+  padding: 12px 24px;
+  font-size: 18px;
+  background-color: #fc6f11;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.maze-letter-buttons button:hover {
+  background-color: #e05244;
+}
+
+.maze-error-message {
+  position: absolute;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  color: white;
+  font-weight: bold;
+  background-color: rgba(0, 0, 0, 0.7);
+  padding: 20px;
+  border-radius: 10px;
+  z-index: 1000;
+  text-align: center;
+}
+
+
+
+
